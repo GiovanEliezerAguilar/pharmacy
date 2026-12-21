@@ -1,0 +1,82 @@
+ApotheCare Code Locations
+==========================
+
+Use these keywords with VS Code Search (Ctrl+Shift+F).
+
+Application startup
+-------------------
+Keyword: ApplicationLauncher, launchAll
+File: src/main/java/finalproject/ApplicationLauncher.java
+Controls the shared FlatLaf setup and startup of the login and kiosk windows.
+
+POS layout and behavior
+----------------------
+Keyword: POSpharmacy, buildContent, createSidebar
+File: src/main/java/finalproject/POSpharmacy.java
+Controls the POS window layout, left navigation, search bar, product cards, cart, checkout, and payment flow.
+
+POS search
+----------
+Keyword: searchField, updateSearchResults, currentSearchText
+File: src/main/java/finalproject/POSpharmacy.java
+Controls the medicine search field, search hint, category filtering, and live results.
+
+Cart removal and manager approval
+---------------------------------
+Keyword: selectedIndices, MANAGER_ID, Confirm cart removal
+File: src/main/java/finalproject/POSpharmacy.java
+Controls selecting multiple cart items, confirmation, manager approval, and removal.
+The temporary manager ID is E001.
+
+Staff users
+-----------
+Keyword: EDIT USER INFORMATION HERE, USERS, StaffAccount
+File: src/main/java/finalproject/LoginStaffAuthService.java
+Edit the default staff records in the USERS static block near the top of the file.
+StaffAccount value order:
+fullName, role, password, department, employmentType, email, phoneNumber, address, joinedDate
+
+Inventory records
+-----------------
+Keyword: EDIT INVENTORY DATA HERE, MEDICINES, Medicine
+File: src/main/java/finalproject/POSInventoryDatabase.java
+Edit the default medicine records in the MEDICINES list near the top of the file.
+
+Login colors and assets
+----------------------
+Keyword: EDIT LOGIN COLORS HERE, COLORS
+File: src/main/java/finalproject/LoginUIStyle.java
+Edit the shared login screen colors here.
+
+Keyword: apothecare.png, products
+Folder: src/main/resources/
+The ApotheCare logo is in the resources root. Product images are in resources/products/.
+
+Staff profile display
+---------------------
+Keyword: POSUserProfile, getAccount, getFullName
+Files: src/main/java/finalproject/POSUserProfile.java and LoginStaffAuthService.java
+Controls which staff account values are displayed in the profile window.
+
+Queue database
+-------------
+Keyword: KioskQueueDatabase, TICKETS, currentlyServing
+File: src/main/java/finalproject/KioskQueueDatabase.java
+Stores queue tickets in memory while the application is running.
+
+Queue behavior
+--------------
+Keyword: KioskQueueBackend, TIMEOUT_MILLISECONDS, createNextTicketNumber
+File: src/main/java/finalproject/KioskQueueBackend.java
+Controls queue numbering, selected services, and kiosk inactivity timers.
+
+Build and validation
+--------------------
+Keyword: pom.xml, maven.compiler, package
+File: pom.xml
+Maven project settings and Java version configuration.
+Build command:
+mvn clean package
+The project targets Java 25. Run/debug it with a Java 25 runtime. The workspace config in
+../.vscode/settings.json selects the installed Java 25 runtime for VS Code. For terminal
+builds, set JAVA_HOME to a JDK 25 installation before running Maven.
