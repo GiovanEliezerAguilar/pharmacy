@@ -9,7 +9,7 @@ Database - Local Database mySQL workbench
 Contributions are welcome!
 
 ## License
-Default License
+MIT LICENSE applies. Check `LICENSE` for more information.
 
 ## Contact
 (Main) giovancrisostomo@gmail.com
